@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Светлана таргетолог 🌍 для локального бизнеса</title>
+  <meta name="description" content="Привлечение клиентов из Instagram для локального бизнеса: консультация, запуск рекламы под ключ и ведение." />
+  <style>
+    :root {
+      --bg: #111216;
+      --surface: #1a1c23;
+      --surface-hover: #22252f;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f5f6f8;
+      --muted: #a1a6b3;
+      --accent: #f5c518;
+      --accent-dark: #141416;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(245, 197, 24, 0.16), transparent 52%),
+        radial-gradient(circle at 85% 95%, rgba(245, 197, 24, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px 16px 48px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    /* 1. Первый экран: оффер для локального бизнеса */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 8px 6px 2px;
+    }
+
+    .avatar-ring {
+      width: min(100%, 380px);
+      aspect-ratio: 1 / 1;
+      height: auto;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, var(--accent), rgba(245, 197, 24, 0.25));
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.54);
+      margin-bottom: 16px;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #232630;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      transform: scale(1.48);
+      transform-origin: 50% 34%;
+      display: block;
+    }
+
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(245, 197, 24, 0.12);
+      border: 1px solid rgba(245, 197, 24, 0.3);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }
+
+    h1 { margin: 0 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -0.2px; line-height: 1.25; }
+    .role { font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    .tagline { margin: 0; font-size: 14px; line-height: 1.45; color: #d5d9e3; max-width: 350px; }
+
+    /* Главная кнопка на первом экране */
+    .hero-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      background: var(--accent);
+      color: var(--accent-dark);
+      border: none;
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(245, 197, 24, 0.24);
+      text-align: left;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+    .hero-cta:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .cta-title { font-size: 15.5px; font-weight: 800; line-height: 1.2; }
+    .cta-sub { font-size: 12.5px; opacity: 0.82; margin-top: 2px; font-weight: 600; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+    }
+
+    .section-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin: 4px 4px -6px;
+    }
+
+    .about-text {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #dfe3ec;
+    }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 11px;
+    }
+
+    .tag {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    /* С чем помогаю (боли локального бизнеса) */
+    .pain-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #e2e6ef;
+    }
+
+    .pain-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .pain-dot {
+      color: var(--accent);
+      font-weight: 900;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Услуги (строго по OFFERS.md: 3 формата без аудита) */
+    details.service {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+
+    details.service[open] { border-color: rgba(245, 197, 24, 0.42); }
+
+    details.service summary {
+      list-style: none;
+      padding: 15px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    details.service summary::-webkit-details-marker { display: none; }
+
+    .srv-left { display: flex; flex-direction: column; gap: 3px; }
+    .srv-name { font-size: 15px; font-weight: 700; color: var(--text); }
+    .srv-meta { font-size: 12.5px; color: var(--muted); }
+
+    .srv-price {
+      background: rgba(245, 197, 24, 0.14);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .srv-body {
+      padding: 0 16px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #d2d6e0;
+    }
+
+    .srv-body p { margin: 11px 0 8px; }
+    .srv-body ul { margin: 6px 0 14px; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }
+
+    .srv-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent);
+      color: var(--accent-dark);
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* 3. Скрины результатов (горизонтальный свайп + лайтбокс) */
+    .screens-row {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(245, 197, 24, 0.35) transparent;
+    }
+
+    .screen-card {
+      flex: 0 0 265px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .screen-card:hover { border-color: rgba(245, 197, 24, 0.45); transform: translateY(-1px); }
+
+    .screen-thumb {
+      width: 100%;
+      height: 152px;
+      background: #f3efe6;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    .screen-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .zoom-chip {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(17, 18, 22, 0.8);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .screen-cap {
+      padding: 11px 12px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .screen-cap span {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: #cdd2dc;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .screen-stat {
+      display: inline-block;
+      margin-top: 6px;
+      background: rgba(245, 197, 24, 0.14);
+      color: var(--accent);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 8px;
+    }
+
+    /* Лайтбокс для увеличения скринов кейсов */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 200;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Отзывы (горизонтальная карусель реальных скринов из Telegram) */
+    .reviews {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(245, 197, 24, 0.35) transparent;
+    }
+
+    .review {
+      flex: 0 0 320px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .review:hover { border-color: rgba(245, 197, 24, 0.45); transform: translateY(-1px); }
+
+    .review-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+      padding: 0 2px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .stars { color: var(--accent); letter-spacing: 1px; font-size: 11.5px; flex-shrink: 0; }
+    .review-img {
+      width: 100%;
+      height: 195px;
+      object-fit: contain;
+      background: #14161c;
+      border-radius: 12px;
+      display: block;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Финальный CTA + переход в Telegram и WhatsApp */
+    .helper-card {
+      background: linear-gradient(145deg, #1d2029, #171920);
+      border: 1px solid rgba(245, 197, 24, 0.22);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #d2d6e0;
+    }
+    .helper-card strong { color: var(--accent); display: block; margin-bottom: 3px; font-size: 14.5px; }
+
+    .messenger-stack { display: flex; flex-direction: column; gap: 10px; }
+
+    .btn-tg, .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      border: none;
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .btn-tg {
+      background: linear-gradient(135deg, #2aabee, #229ed9);
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(34, 158, 217, 0.28);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #25d366, #1fb857);
+      color: #062411;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.24);
+    }
+
+    .btn-tg:hover, .btn-wa:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .btn-sub { display: block; font-size: 12px; font-weight: 600; opacity: 0.88; margin-top: 2px; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--accent);
+      color: #111;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 99;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    footer { text-align: center; font-size: 11.5px; color: #6b7280; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- 1. ШАПКА -->
+    <section class="hero">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <img class="avatar" id="avatarImg" src="avatar.jpg" alt="Светлана — таргетолог для локального бизнеса" />
+        </div>
+      </div>
+      <h1 id="profileName">Светлана таргетолог 🌍 для локального бизнеса</h1>
+      <div class="role" id="profileRole">РФ · РБ · ЕС · USA</div>
+      <p class="tagline" id="profileTagline">Помогаю получать качественные обращения без лишних трат</p>
+    </section>
+
+    <!-- 2. ОБСУДИТЬ ВАШ ПРОЕКТ -->
+    <button class="hero-cta" type="button" data-action="launch">
+      <div class="cta-title">Обсудить ваш проект</div>
+      <span style="font-size:20px;font-weight:800;">→</span>
+    </button>
+
+    <!-- 3. КОРОТКО ОБО МНЕ -->
+    <div class="section-title">Коротко обо мне</div>
+    <section class="card">
+      <p class="about-text">
+        В рекламе с 2022 года. Работаю с услугами и офлайн-проектами — от салонов красоты и мастерских до ремонта.
+      </p>
+      <div class="about-tags">
+        <span class="tag">С 2022 года</span>
+        <span class="tag">Услуги и офлайн-бизнес</span>
+      </div>
+    </section>
+
+    <!-- 4. КЕЙСЫ -->
+    <div class="section-title">Реальные кейсы в Instagram (нажмите, чтобы увеличить)</div>
+    <section class="screens-row" aria-label="Реальные кейсы">
+      <div class="screen-card" data-zoom="cases/case-nice.jpg">
+        <div class="screen-thumb">
+          <img src="cases/case-nice.jpg" alt="Кейс: Салон красоты, Ницца, Франция" />
+          <span class="zoom-chip">🔍 Увеличить</span>
+        </div>
+        <div class="screen-cap">
+          Салон красоты · Ницца 🇫🇷
+          <span>Стрижка, окрашивание и уход за волосами. 2 способа: Direct и лид-формы. За 2 месяца — 383 заявки при затратах $2 044.</span>
+          <div class="screen-stat">383 заявки · $5,34 / обращение</div>
+        </div>
+      </div>
+
+      <div class="screen-card" data-zoom="cases/case-ba.jpg">
+        <div class="screen-thumb">
+          <img src="cases/case-ba.jpg" alt="Кейс: Ручная чистка обуви, Буэнос-Айрес" />
+          <span class="zoom-chip">🔍 Увеличить</span>
+        </div>
+        <div class="screen-cap">
+          Чистка обуви · Буэнос-Айрес 🇦🇷
+          <span>Реклама с переходом в Direct. За 5 дней и $11,20 — 29 переписок ($0,39), 23 целевых обращения и 9 заказов.</span>
+          <div class="screen-stat">9 заказов по $1,24 · Direct $0,39</div>
+        </div>
+      </div>
+
+      <div class="screen-card" data-zoom="cases/case-sf.jpg">
+        <div class="screen-thumb">
+          <img src="cases/case-sf.jpg" alt="Кейс: Ремонт и реконструкция, Сан-Франциско" />
+          <span class="zoom-chip">🔍 Увеличить</span>
+        </div>
+        <div class="screen-cap">
+          Ремонт и реконструкция · США 🇺🇸
+          <span>San Francisco Bay Area. Расход $1 410,90: 36 диалогов в Messenger ($14,14) и 11 заявок с лид-форм по ремонту и кухням.</span>
+          <div class="screen-stat">36 диалогов ($14,14) + 11 лидов</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ОТЗЫВЫ (КАРУСЕЛЬ: 1-Й САЛОН КРАСОТЫ, ДАЛЬШЕ СВАЙП) -->
+    <div class="section-title">Отзывы клиентов (листайте вправо →)</div>
+    <section class="reviews" aria-label="Отзывы клиентов">
+      <article class="review" data-zoom="reviews/review-2.jpg">
+        <div class="review-head">
+          <span>Салон красоты · загрузили мастера</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <img class="review-img" src="reviews/review-2.jpg" alt="Отзыв салона: мастера загрузили, переносим бюджет на массаж" />
+      </article>
+      <article class="review" data-zoom="reviews/review-1.png">
+        <div class="review-head">
+          <span>18 заявок за 2 дня — половина в запись</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <img class="review-img" src="reviews/review-1.png" alt="Отзыв клиента: 18 заявок за два дня" />
+      </article>
+    </section>
+
+    <!-- 6. КАК МЫ МОЖЕМ ПОРАБОТАТЬ -->
+    <div class="section-title">Как мы можем поработать</div>
+
+    <details class="service" open>
+      <summary>
+        <div class="srv-left">
+          <span class="srv-name">Запуск рекламы под ключ</span>
+          <span class="srv-meta">От идеи и объявлений до обращений в Direct</span>
+        </div>
+        <span class="srv-price">Под ключ</span>
+      </summary>
+      <div class="srv-body">
+        <p>Настраиваю кампанию под ваш город и задачу: тестируем разные подходы и оставляем то, что действительно приводит клиентов.</p>
+        <ul>
+          <li>Готовлю объявления под разные сегменты вашей аудитории</li>
+          <li>Показываю, какие объявления приносят заявки</li>
+          <li>Слежу за бюджетом и даю понятные цифры без сложных терминов</li>
+        </ul>
+        <button class="srv-btn" type="button" data-action="launch">Пишите «ЗАПУСК», чтобы обсудить ваш проект</button>
+      </div>
+    </details>
+
+    <details class="service">
+      <summary>
+        <div class="srv-left">
+          <span class="srv-name">Консультация по рекламе</span>
+          <span class="srv-meta">Понятный план, если хотите вести всё сами</span>
+        </div>
+        <span class="srv-price">140 BYN</span>
+      </summary>
+      <div class="srv-body">
+        <p>Если реклама уже была — разберём ваш кабинет, объявления и переписки, чтобы найти, где теряются клиенты.</p>
+        <ul>
+          <li>Понимаете, что исправить первым</li>
+          <li>Знаете, что тестировать и как улучшить результат</li>
+        </ul>
+        <button class="srv-btn" type="button" data-action="consult">Пишите «КОНСУЛЬТАЦИЯ»</button>
+      </div>
+    </details>
+
+    <details class="service">
+      <summary>
+        <div class="srv-left">
+          <span class="srv-name">Ведение рекламы</span>
+          <span class="srv-meta">Регулярные обращения каждый месяц</span>
+        </div>
+        <span class="srv-price">Договорная</span>
+      </summary>
+      <div class="srv-body">
+        <p>Обновляю объявления, слежу за ценой обращения, усиливаю рабочие кампании и присылаю короткий понятный отчёт.</p>
+        <button class="srv-btn" type="button" data-action="general">Обсудить ведение проекта</button>
+      </div>
+    </details>
+
+    <!-- 7. ПЕРЕЙТИ В WHATSAPP ИЛИ TELEGRAM -->
+    <section class="helper-card">
+      <strong>Январь — лучшее время для рекламы</strong>
+      Конкуренция после праздников ниже, а люди снова активно ищут услуги. Напишите, чем занимаетесь — обсудим ваш проект.
+    </section>
+
+    <div class="section-title">Написать мне</div>
+    <section class="messenger-stack">
+      <button class="btn-tg" type="button" data-channel="telegram">
+        <div>
+          Написать в Telegram
+          <span class="btn-sub">Отвечаю быстрее всего</span>
+        </div>
+        <span style="font-size:22px;">✈</span>
+      </button>
+
+      <button class="btn-wa" type="button" data-channel="whatsapp">
+        <div>
+          Написать в WhatsApp
+          <span class="btn-sub">Удобно, если вы чаще общаетесь там</span>
+        </div>
+        <span style="font-size:22px;">💬</span>
+      </button>
+    </section>
+
+    <footer>Светлана · Реклама в Instagram</footer>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt="Кейс крупно" /></div>
+
+  <script src="config.js"></script>
+  <script>
+    const cfg = window.TAPLINK_CONFIG || { contacts: {}, prefillMessages: {} };
+    if (cfg.name) document.getElementById('profileName').textContent = cfg.name;
+    if (cfg.role) document.getElementById('profileRole').textContent = cfg.role;
+    if (cfg.tagline) document.getElementById('profileTagline').textContent = cfg.tagline;
+    if (cfg.avatar) document.getElementById('avatarImg').src = cfg.avatar;
+
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+    }
+
+    function openContact(actionKey, preferredChannel) {
+      const text = (cfg.prefillMessages && cfg.prefillMessages[actionKey]) || 'Здравствуйте!';
+      const c = cfg.contacts || {};
+
+      if (preferredChannel === 'whatsapp' && c.whatsappPhone) {
+        const phone = c.whatsappPhone.replace(/\D/g, '');
+        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        return;
+      }
+      if (c.telegramUsername) {
+        const tg = c.telegramUsername.replace(/^@/, '');
+        window.open(`https://t.me/${tg}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        return;
+      }
+      if (c.whatsappPhone) {
+        const phone = c.whatsappPhone.replace(/\D/g, '');
+        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        return;
+      }
+
+      if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+      showToast('Укажите Telegram / WhatsApp в config.js — текст заявки скопирован');
+    }
+
+    document.querySelectorAll('[data-action]').forEach((btn) => {
+      btn.addEventListener('click', () => openContact(btn.dataset.action));
+    });
+
+    document.querySelectorAll('[data-channel]').forEach((btn) => {
+      if (btn.dataset.channel === 'whatsapp' && !(cfg.contacts && cfg.contacts.whatsappPhone)) {
+        btn.style.display = 'none';
+      }
+      btn.addEventListener('click', () => openContact('general', btn.dataset.channel));
+    });
+
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('[data-zoom]').forEach((card) => {
+      card.addEventListener('click', () => {
+        lbImg.src = card.dataset.zoom;
+        lb.classList.add('open');
+      });
+    });
+    lb.addEventListener('click', () => lb.classList.remove('open'));
+  </script>
+</body>
+</html>
