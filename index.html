@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Светлана таргетолог 🌍 для локального бизнеса</title>
+  <meta name="description" content="Привлечение клиентов из Instagram для локального бизнеса: консультация, запуск рекламы под ключ и ведение." />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1560252479134068');
+    fbq('init', '1066242116528412');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1560252479134068&ev=PageView&noscript=1"
+  /><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1066242116528412&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <style>
+    :root {
+      --bg: #111216;
+      --surface: #1a1c23;
+      --surface-hover: #22252f;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f5f6f8;
+      --muted: #a1a6b3;
+      --accent: #f5c518;
+      --accent-dark: #141416;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(245, 197, 24, 0.16), transparent 52%),
+        radial-gradient(circle at 85% 95%, rgba(245, 197, 24, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px 16px 48px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    /* 1. Первый экран: оффер для локального бизнеса */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 8px 6px 2px;
+    }
+
+    .avatar-ring {
+      width: min(100%, 380px);
+      aspect-ratio: 1 / 1;
+      height: auto;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, var(--accent), rgba(245, 197, 24, 0.25));
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.54);
+      margin-bottom: 16px;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #232630;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 22%;
+      transform: scale(1.42);
+      transform-origin: 50% 34%;
+      display: block;
+    }
+
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(245, 197, 24, 0.12);
+      border: 1px solid rgba(245, 197, 24, 0.3);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }
+
+    h1 { margin: 0 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -0.2px; line-height: 1.25; }
+    .role { font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    .tagline { margin: 0; font-size: 14px; line-height: 1.45; color: #d5d9e3; max-width: 350px; }
+
+    /* Главная кнопка на первом экране */
+    .hero-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      background: var(--accent);
+      color: var(--accent-dark);
+      border: none;
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(245, 197, 24, 0.24);
+      text-align: left;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+    .hero-cta:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .cta-title { font-size: 15.5px; font-weight: 800; line-height: 1.2; }
+    .cta-sub { font-size: 12.5px; opacity: 0.82; margin-top: 2px; font-weight: 600; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+    }
+
+    .section-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin: 4px 4px -6px;
+    }
+
+    .about-text {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #dfe3ec;
+    }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 11px;
+    }
+
+    .tag {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    /* С чем помогаю (боли локального бизнеса) */
+    .pain-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #e2e6ef;
+    }
+
+    .pain-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .pain-dot {
+      color: var(--accent);
+      font-weight: 900;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Услуги (строго по OFFERS.md: 3 формата без аудита) */
+    details.service {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+
+    details.service[open] { border-color: rgba(245, 197, 24, 0.42); }
+
+    details.service summary {
+      list-style: none;
+      padding: 15px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    details.service summary::-webkit-details-marker { display: none; }
+
+    .srv-left { display: flex; flex-direction: column; gap: 3px; }
+    .srv-name { font-size: 15px; font-weight: 700; color: var(--text); }
+    .srv-meta { font-size: 12.5px; color: var(--muted); }
+
+    .srv-price {
+      background: rgba(245, 197, 24, 0.14);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .srv-body {
+      padding: 0 16px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #d2d6e0;
+    }
+
+    .srv-body p { margin: 11px 0 8px; }
+    .srv-body ul { margin: 6px 0 14px; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }
+
+    .srv-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent);
+      color: var(--accent-dark);
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* 3. Скрины результатов (горизонтальный свайп + лайтбокс) */
+    .screens-row {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(245, 197, 24, 0.35) transparent;
+    }
+
+    .screen-card {
+      flex: 0 0 265px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .screen-card:hover { border-color: rgba(245, 197, 24, 0.45); transform: translateY(-1px); }
+
+    .screen-thumb {
+      width: 100%;
+      height: 152px;
+      background: #f3efe6;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    .screen-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .zoom-chip {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(17, 18, 22, 0.8);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .screen-cap {
+      padding: 11px 12px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .screen-cap span {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: #cdd2dc;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .screen-stat {
+      display: inline-block;
+      margin-top: 6px;
+      background: rgba(245, 197, 24, 0.14);
+      color: var(--accent);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 8px;
+    }
+
+    /* Лайтбокс для увеличения скринов кейсов */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 200;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Отзывы (горизонтальная карусель реальных скринов из Telegram) */
+    .reviews {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(245, 197, 24, 0.35) transparent;
+    }
+
+    .review {
+      flex: 0 0 320px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .review:hover { border-color: rgba(245, 197, 24, 0.45); transform: translateY(-1px); }
+
+    .review-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+      padding: 0 2px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .stars { color: var(--accent); letter-spacing: 1px; font-size: 11.5px; flex-shrink: 0; }
+    .review-img {
+      width: 100%;
+      height: 195px;
+      object-fit: contain;
+      background: #14161c;
+      border-radius: 12px;
+      display: block;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Этапы работы */
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      position: relative;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      position: relative;
+    }
+
+    .step-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 14px;
+      top: 30px;
+      bottom: -18px;
+      width: 1.5px;
+      background: rgba(245, 197, 24, 0.22);
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(245, 197, 24, 0.14);
+      border: 1px solid rgba(245, 197, 24, 0.38);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-content { display: flex; flex-direction: column; gap: 6px; }
+    .step-title { font-size: 14px; font-weight: 700; color: var(--text); line-height: 1.3; }
+    .step-desc { font-size: 12.5px; line-height: 1.5; color: #c7ccd8; display: flex; flex-direction: column; gap: 6px; }
+    .step-desc p { margin: 0; }
+
+    /* Финальный CTA + переход в Telegram и WhatsApp */
+    .helper-card {
+      background: linear-gradient(145deg, #1d2029, #171920);
+      border: 1px solid rgba(245, 197, 24, 0.22);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #d2d6e0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .helper-card strong { color: var(--accent); display: block; margin-bottom: 0; font-size: 14.5px; }
+    .helper-card p { margin: 0; }
+
+    /* Форма заявки */
+    .lead-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .lead-input {
+      width: 100%;
+      background: #12141a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .lead-input::placeholder { color: #7c8291; }
+    .lead-input:focus { border-color: rgba(245, 197, 24, 0.55); }
+    .lead-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: #a9afbd;
+      cursor: pointer;
+    }
+    .lead-consent input {
+      margin-top: 2px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .lead-submit {
+      width: 100%;
+      background: var(--accent);
+      color: var(--accent-dark);
+      border: none;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(245, 197, 24, 0.22);
+      transition: transform 0.14s ease, filter 0.14s ease, opacity 0.15s ease;
+    }
+    .lead-submit:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .lead-submit:disabled { opacity: 0.65; cursor: wait; transform: none; }
+    .lead-status {
+      font-size: 12.5px;
+      line-height: 1.45;
+      text-align: center;
+      display: none;
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+    .lead-status.ok {
+      display: block;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #86efac;
+    }
+    .lead-status.err {
+      display: block;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #fca5a5;
+    }
+    .lead-hp { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
+
+    .messenger-stack { display: flex; flex-direction: column; gap: 10px; }
+
+    .btn-tg, .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      border: none;
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .btn-tg {
+      background: linear-gradient(135deg, #2aabee, #229ed9);
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(34, 158, 217, 0.28);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #25d366, #1fb857);
+      color: #062411;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.24);
+    }
+
+    .btn-tg:hover, .btn-wa:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .btn-sub { display: block; font-size: 12px; font-weight: 600; opacity: 0.88; margin-top: 2px; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--accent);
+      color: #111;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 99;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .closing-note {
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #c7ccd8;
+      margin: 6px 8px 0;
+    }
+
+    footer { text-align: center; font-size: 11.5px; color: #6b7280; margin-top: 2px; line-height: 1.5; }
+    .footer-legal { font-size: 11px; color: #5b6170; margin-top: 2px; }
+    .footer-link {
+      background: none;
+      border: none;
+      padding: 0;
+      margin-top: 4px;
+      color: #8b92a3;
+      font-size: 11px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .footer-link:hover { color: var(--accent); }
+
+    .cookie-banner {
+      position: fixed;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      width: calc(100% - 24px);
+      max-width: 400px;
+      background: rgba(24, 26, 33, 0.96);
+      border: 1px solid rgba(245, 197, 24, 0.28);
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 120;
+      backdrop-filter: blur(8px);
+    }
+    .cookie-banner.show { display: flex; }
+    .cookie-text { font-size: 11.5px; line-height: 1.4; color: #cdd2dc; margin: 0; }
+    .cookie-link {
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--accent);
+      font-size: 11.5px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .cookie-btn {
+      background: var(--accent);
+      color: var(--accent-dark);
+      border: none;
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .privacy-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 250;
+      backdrop-filter: blur(4px);
+    }
+    .privacy-modal.open { display: flex; }
+    .privacy-dialog {
+      width: 100%;
+      max-width: 420px;
+      max-height: 84vh;
+      background: var(--surface);
+      border: 1px solid rgba(245, 197, 24, 0.28);
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.65);
+    }
+    .privacy-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .privacy-head h2 { margin: 0; font-size: 14.5px; font-weight: 800; color: var(--text); }
+    .privacy-close {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: var(--text);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 14px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .privacy-body {
+      padding: 14px 16px 18px;
+      overflow-y: auto;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #cfd4e0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .privacy-body h3 { margin: 4px 0 0; font-size: 13px; font-weight: 700; color: var(--accent); }
+    .privacy-body p { margin: 0; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- 1. ШАПКА -->
+    <section class="hero">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <img class="avatar" id="avatarImg" src="avatar.jpg?v=3" alt="Светлана — таргетолог для локального бизнеса" />
+        </div>
+      </div>
+      <h1 id="profileName">Светлана таргетолог 🌍 для локального бизнеса</h1>
+      <div class="role" id="profileRole">РБ · ЕС · USA</div>
+      <p class="tagline" id="profileTagline">Лиды в ваш бизнес через 48 часов после запуска рекламы. Первые 10 заявок - бесплатно</p>
+    </section>
+
+    <!-- 2. ОБСУДИТЬ ВАШ ПРОЕКТ -->
+    <button class="hero-cta" type="button" data-action="launch">
+      <div class="cta-title">Получить консультацию бесплатно</div>
+      <span style="font-size:20px;font-weight:800;">→</span>
+    </button>
+
+    <!-- 3. КОРОТКО ОБО МНЕ -->
+    <div class="section-title">Коротко обо мне</div>
+    <section class="card">
+      <p class="about-text">
+        Работаю с услугами и офлайн-проектами — от салонов красоты и мастерских до ремонта. Помогаю получать качественные обращения без лишних трат
+      </p>
+    </section>
+
+    <!-- 4. КЕЙСЫ -->
+    <div class="section-title">Кейсы в Instagram (нажмите, чтобы увеличить)</div>
+    <section class="screens-row" aria-label="Кейсы в Instagram">
+      <div class="screen-card" data-zoom="cases/case-nice.jpg">
+        <div class="screen-thumb">
+          <img src="cases/case-nice.jpg" alt="Кейс: Салон красоты, Ницца, Франция" />
+          <span class="zoom-chip">🔍 Увеличить</span>
+        </div>
+        <div class="screen-cap">
+          Салон красоты · Ницца 🇫🇷
+          <span>Стрижка, окрашивание и уход за волосами. За 2 месяца — 383 заявки при затратах $2 044.</span>
+          <div class="screen-stat">383 заявки · $5,34 / обращение</div>
+        </div>
+      </div>
+
+      <div class="screen-card" data-zoom="cases/case-ba.jpg">
+        <div class="screen-thumb">
+          <img src="cases/case-ba.jpg" alt="Кейс: Ручная чистка обуви, Буэнос-Айрес" />
+          <span class="zoom-chip">🔍 Увеличить</span>
+        </div>
+        <div class="screen-cap">
+          Чистка обуви · Буэнос-Айрес 🇦🇷
+          <span>За 5 дней и $11,20 — 29 переписок ($0,39), 23 целевых обращения и 9 заказов.</span>
+          <div class="screen-stat">9 заказов по $1,24 · Direct $0,39</div>
+        </div>
+      </div>
+
+      <div class="screen-card" data-zoom="cases/case-sf.jpg">
+        <div class="screen-thumb">
+          <img src="cases/case-sf.jpg" alt="Кейс: Ремонт и реконструкция, Сан-Франциско" />
+          <span class="zoom-chip">🔍 Увеличить</span>
+        </div>
+        <div class="screen-cap">
+          Ремонт и реконструкция · США 🇺🇸
+          <span>San Francisco Bay Area. Расход $1 410,90: 36 диалогов в Messenger ($14,14) и 11 заявок с лид-форм по ремонту и кухням.</span>
+          <div class="screen-stat">36 диалогов ($14,14) + 11 лидов</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ОТЗЫВЫ (КАРУСЕЛЬ: 1-Й САЛОН КРАСОТЫ, ДАЛЬШЕ СВАЙП) -->
+    <div class="section-title">Отзывы клиентов (листайте вправо →)</div>
+    <section class="reviews" aria-label="Отзывы клиентов">
+      <article class="review" data-zoom="reviews/review-2.jpg">
+        <div class="review-head">
+          <span>Салон красоты · загрузили мастера</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <img class="review-img" src="reviews/review-2.jpg" alt="Отзыв салона: мастера загрузили, переносим бюджет на массаж" />
+      </article>
+      <article class="review" data-zoom="reviews/review-1.png">
+        <div class="review-head">
+          <span>18 заявок за 2 дня — половина в запись</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <img class="review-img" src="reviews/review-1.png" alt="Отзыв клиента: 18 заявок за два дня" />
+      </article>
+    </section>
+
+    <!-- 6. КАК МЫ МОЖЕМ ПОРАБОТАТЬ -->
+    <div class="section-title">Как мы можем поработать</div>
+
+    <details class="service" open>
+      <summary>
+        <div class="srv-left">
+          <span class="srv-name">Реклама в Instagram / Facebook</span>
+          <span class="srv-meta">От планирования до получения результата</span>
+        </div>
+        <span class="srv-price">Договорная</span>
+      </summary>
+      <div class="srv-body">
+        <p>Запускаю кампанию под вашу задачу: лиды, узнаваемость, продажи, набор подписчиков</p>
+        <ul>
+          <li>Делаю анализ ниши, продукта, конкурентов. На основе этого создаю стратегию, макеты и запускаю рекламу.</li>
+          <li>Показываю, что лучше работает и приносит результат. Ежедневная (еженедельная) отчетность и предложения по улучшению</li>
+        </ul>
+        <button class="srv-btn" type="button" data-action="launch">Обсудить проект</button>
+      </div>
+    </details>
+
+    <!-- 7. ЭТАПЫ РАБОТЫ -->
+    <div class="section-title">Этапы работы</div>
+    <section class="card">
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <div class="step-title">Знакомство, бесплатная консультация</div>
+            <div class="step-desc">
+              <p>Обсуждаем ваш бизнес, цели и готовность профиля к запуску.</p>
+              <p>После разговора отправляю рекомендации по улучшению Instagram / Facebook.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <div class="step-title">Бриф</div>
+            <div class="step-desc">
+              <p>Передаёте информацию для работы, при необходимости заключаем договор.</p>
+              <p>Изучаю нишу, конкурентов и готовлю макеты под вашу аудиторию.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <div class="step-title">Стратегия и запуск</div>
+            <div class="step-desc">
+              <p>Согласовываем стратегию: кому, где и что показываем, чтобы привести к покупке.</p>
+              <p>Запускаем рекламу. Количество макетов не ограничено.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <div class="step-title">Первые заявки и оптимизация</div>
+            <div class="step-desc">
+              <p>Слежу за ценой обращения, отключаю слабые объявления и усиливаю рабочие.</p>
+              <p>Отчёт (ежедневно или еженедельно) — удобно смотреть с любого устройства.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">05</div>
+          <div class="step-content">
+            <div class="step-title">Понятный отчет и рост</div>
+            <div class="step-desc">
+              <p>Показываю цифры без сложных терминов, обновляю объявления и масштабирую рабочие связки.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ПЕРЕЙТИ В WHATSAPP ИЛИ TELEGRAM -->
+    <section class="helper-card">
+      <strong>Январь — лучшее время для рекламы</strong>
+      <p>Конкуренция ниже после праздников. И люди начинают задумываться о себе, своем здоровье, внешности, образовании и новых целях.</p>
+      <p>Именно поэтому этот период особенно интересен для сферы красоты, косметологии, фитнеса, образования и wellness-бизнеса.</p>
+      <p>Напишите, рассчитаю на какие цифры вы можете выйти в ближайшее время. Покажу какими способами привести клиентов в вашей нише.</p>
+    </section>
+
+    <div class="section-title">Оставить заявку</div>
+    <section class="card">
+      <form class="lead-form" id="leadForm" novalidate>
+        <input class="lead-hp" type="text" name="website" tabindex="-1" autocomplete="off" />
+        <input class="lead-input" type="text" name="name" placeholder="Ваше имя *" required maxlength="120" />
+        <input class="lead-input" type="text" name="niche" placeholder="Ниша или ссылка на Instagram" maxlength="300" />
+        <input class="lead-input" type="text" name="contact" placeholder="Telegram (@ник) или WhatsApp *" required maxlength="160" />
+        <label class="lead-consent">
+          <input type="checkbox" name="consent" required checked />
+          <span>Соглашаюсь на обработку персональных данных в соответствии с <button class="cookie-link" type="button" data-open-privacy>Политикой конфиденциальности</button></span>
+        </label>
+        <button class="lead-submit" type="submit" id="leadSubmit">Оставить заявку</button>
+        <div class="lead-status" id="leadStatus"></div>
+      </form>
+    </section>
+
+    <div class="section-title">Связаться</div>
+    <section class="messenger-stack">
+      <button class="btn-tg" type="button" data-channel="telegram">
+        <div>
+          Написать в Telegram
+          <span class="btn-sub">Отвечаю быстрее всего</span>
+        </div>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0;">
+          <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+        </svg>
+      </button>
+
+      <button class="btn-wa" type="button" data-channel="whatsapp">
+        <div>
+          Написать в WhatsApp
+          <span class="btn-sub">Удобно, если вы чаще общаетесь там</span>
+        </div>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0;">
+          <path d="M12.031 2C6.504 2 2.008 6.495 2.008 12.022c0 1.766.461 3.49 1.337 5.011L2 22l5.106-1.339a9.98 9.98 0 0 0 4.925 1.298h.004c5.526 0 10.022-4.496 10.022-10.022A9.96 9.96 0 0 0 19.124 4.93 9.95 9.95 0 0 0 12.031 2zm5.826 14.178c-.246.693-1.43 1.326-1.976 1.409-.506.076-1.147.108-1.85-.116-.426-.136-.973-.317-1.675-.62-2.948-1.272-4.872-4.244-5.019-4.44-.146-.196-1.198-1.594-1.198-3.041 0-1.447.758-2.159 1.028-2.453.269-.294.588-.368.784-.368.196 0 .392.002.564.01.181.009.423-.069.662.505.245.588.833 2.035.907 2.182.073.147.122.319.024.515-.098.196-.147.319-.294.49-.147.172-.309.384-.441.515-.147.147-.3.306-.129.6.171.294.762 1.257 1.637 2.037 1.124 1.002 2.072 1.313 2.366 1.46.294.147.466.123.637-.074.172-.196.736-.858.932-1.152.196-.294.392-.245.662-.147.269.098 1.716.809 2.01.956.294.147.49.221.564.343.073.123.073.711-.173 1.404z"/>
+        </svg>
+      </button>
+    </section>
+
+    <p class="closing-note">Спасибо, что заглянули ко мне. Буду рада нашему сотрудничеству.</p>
+
+    <footer>
+      <div>Светлана · Реклама в Instagram</div>
+      <div class="footer-legal">Шабайлова С.А. · УНП EE6997672</div>
+      <button class="footer-link" type="button" data-open-privacy>Политика конфиденциальности и cookies</button>
+    </footer>
+  </main>
+
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о cookies">
+    <p class="cookie-text">Сайт использует файлы cookie для корректной работы и удобства просмотра. <button class="cookie-link" type="button" data-open-privacy>Подробнее</button></p>
+    <button class="cookie-btn" id="cookieAccept" type="button">Принять</button>
+  </div>
+
+  <div class="privacy-modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="privacy-dialog">
+      <div class="privacy-head">
+        <h2 id="privacyTitle">Политика конфиденциальности и cookies</h2>
+        <button class="privacy-close" id="privacyClose" type="button" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="privacy-body">
+        <p>Настоящая Политика определяет порядок обработки и защиты персональных данных и файлов cookie пользователей данного сайта в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <h3>1. Владелец сайта</h3>
+        <p>Шабайлова С.А., УНП EE6997672.</p>
+        <h3>2. Какие данные обрабатываются</h3>
+        <p>При заполнении формы заявки на сайте обрабатываются сведения, которые вы добровольно указываете: имя, ниша/ссылка на профиль и контакт для связи (Telegram или WhatsApp). Данные используются исключительно для обратной связи и обсуждения вашего проекта. При переходе по кнопкам связи в Telegram или WhatsApp обмен сообщениями происходит на условиях политики конфиденциальности соответствующего мессенджера.</p>
+        <h3>3. Файлы cookie и аналитика</h3>
+        <p>Сайт может использовать технические файлы cookie, локальное хранилище браузера (localStorage) и аналитический инструмент Meta Pixel для корректного отображения страницы, сохранения вашего выбора и оценки эффективности рекламы. Вы вправе в любой момент ограничить или отключить использование cookie в настройках своего браузера.</p>
+        <h3>4. Права пользователя и контакты</h3>
+        <p>Вы имеете право на получение информации об обработке ваших персональных данных, их изменение, удаление и отзыв согласия. По всем вопросам можно связаться в Telegram (@VKTarget8) или через кнопку WhatsApp на данном сайте.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt="Кейс крупно" /></div>
+
+  <script src="config.js?v=3"></script>
+  <script>
+    const cfg = window.TAPLINK_CONFIG || { contacts: {}, prefillMessages: {} };
+    if (cfg.name) document.getElementById('profileName').textContent = cfg.name;
+    if (cfg.role) document.getElementById('profileRole').textContent = cfg.role;
+    if (cfg.tagline) document.getElementById('profileTagline').textContent = cfg.tagline;
+    if (cfg.avatar) document.getElementById('avatarImg').src = cfg.avatar;
+
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+    }
+
+    function openContact(actionKey, preferredChannel) {
+      if (typeof fbq === 'function') {
+        fbq('track', 'Contact', {
+          content_name: preferredChannel || actionKey || 'contact',
+        });
+      }
+      const text = (cfg.prefillMessages && cfg.prefillMessages[actionKey]) || 'Здравствуйте!';
+      const c = cfg.contacts || {};
+
+      if (preferredChannel === 'whatsapp' && c.whatsappPhone) {
+        const phone = c.whatsappPhone.replace(/\D/g, '');
+        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        return;
+      }
+      if (c.telegramUsername) {
+        const tg = c.telegramUsername.replace(/^@/, '');
+        window.open(`https://t.me/${tg}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        return;
+      }
+      if (c.whatsappPhone) {
+        const phone = c.whatsappPhone.replace(/\D/g, '');
+        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        return;
+      }
+
+      if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+      showToast('Укажите Telegram / WhatsApp в config.js — текст заявки скопирован');
+    }
+
+    document.querySelectorAll('[data-action]').forEach((btn) => {
+      btn.addEventListener('click', () => openContact(btn.dataset.action));
+    });
+
+    document.querySelectorAll('[data-channel]').forEach((btn) => {
+      if (btn.dataset.channel === 'whatsapp' && !(cfg.contacts && cfg.contacts.whatsappPhone)) {
+        btn.style.display = 'none';
+      }
+      btn.addEventListener('click', () => openContact('general', btn.dataset.channel));
+    });
+
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('[data-zoom]').forEach((card) => {
+      card.addEventListener('click', () => {
+        lbImg.src = card.dataset.zoom;
+        lb.classList.add('open');
+      });
+    });
+    lb.addEventListener('click', () => lb.classList.remove('open'));
+
+    const cookieBanner = document.getElementById('cookieBanner');
+    const cookieAccept = document.getElementById('cookieAccept');
+    try {
+      if (!localStorage.getItem('taplink_cookies_accepted')) {
+        cookieBanner.classList.add('show');
+      }
+    } catch {
+      cookieBanner.classList.add('show');
+    }
+    cookieAccept.addEventListener('click', () => {
+      cookieBanner.classList.remove('show');
+      try { localStorage.setItem('taplink_cookies_accepted', '1'); } catch {}
+    });
+
+    const privacyModal = document.getElementById('privacyModal');
+    const privacyClose = document.getElementById('privacyClose');
+    document.querySelectorAll('[data-open-privacy]').forEach((btn) => {
+      btn.addEventListener('click', () => privacyModal.classList.add('open'));
+    });
+    privacyClose.addEventListener('click', () => privacyModal.classList.remove('open'));
+    privacyModal.addEventListener('click', (e) => {
+      if (e.target === privacyModal) privacyModal.classList.remove('open');
+    });
+
+    const leadForm = document.getElementById('leadForm');
+    const leadSubmit = document.getElementById('leadSubmit');
+    const leadStatus = document.getElementById('leadStatus');
+    leadForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      leadStatus.className = 'lead-status';
+      leadStatus.textContent = '';
+
+      const name = leadForm.name.value.trim();
+      const niche = leadForm.niche.value.trim();
+      const contact = leadForm.contact.value.trim();
+      const consent = leadForm.consent.checked;
+      const website = leadForm.website.value;
+
+      if (!name || !contact) {
+        leadStatus.className = 'lead-status err';
+        leadStatus.textContent = 'Пожалуйста, укажите имя и контакт для связи (Telegram или WhatsApp).';
+        return;
+      }
+      if (!consent) {
+        leadStatus.className = 'lead-status err';
+        leadStatus.textContent = 'Отметьте согласие на обработку персональных данных.';
+        return;
+      }
+
+      leadSubmit.disabled = true;
+      leadSubmit.textContent = 'Отправляем...';
+      try {
+        const resp = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, niche, contact, website, pageUrl: window.location.href }),
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok || !data.ok) {
+          throw new Error(data.error || 'Не удалось отправить заявку');
+        }
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', { content_name: 'taplink_form' });
+        }
+        leadForm.reset();
+        leadForm.consent.checked = true;
+        leadStatus.className = 'lead-status ok';
+        leadStatus.textContent = 'Заявка отправлена! Я свяжусь с вами в ближайшее время.';
+      } catch (err) {
+        leadStatus.className = 'lead-status err';
+        leadStatus.textContent = 'Не удалось отправить форму. Напишите мне напрямую в Telegram или WhatsApp ниже.';
+      } finally {
+        leadSubmit.disabled = false;
+        leadSubmit.textContent = 'Оставить заявку';
+      }
+    });
+  </script>
+</body>
+</html>
